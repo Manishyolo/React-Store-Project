@@ -9,7 +9,8 @@ const App = () => {
     
        
       <Routes>
-             <Route path="/products" element={<Allproducts />} />
+          <Route path='/' element={<Allproducts />} />
+      
       <Route path="/products/:productId" element={<ProductDetails />} />
       <Route path="*" element={<h1>404 - Page Not Found</h1>} />
         
